@@ -1,0 +1,26 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "sft_train_path": "data/sft_train.jsonl",
+  "sft_val_path": "data/sft_val.jsonl",
+  "sft_train_sha256": "9746d3becd5f083b283ac75e7a98a9b418f67b53b6524f5957355615173607aa",
+  "sft_val_sha256": "821073ab19879b852daf6262da506db654a1c947c7fadd8847f372c6bfe2ab15",
+  "output_adapter_dir": "checkpoints/part2-lora-defense-v1",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "init_lora_weights": "gaussian",
+  "lr": 0.0001,
+  "epochs": 2,
+  "per_device_batch_size": 4,
+  "grad_accum_steps": 2,
+  "max_seq_len": 1024,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.0,
+  "seed": 42,
+  "dtype": "bfloat16"
+}

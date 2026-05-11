@@ -1,0 +1,15 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "lora_adapter_dir": "checkpoints/part2-lora-defense-v1",
+  "direction_artifact": "experiments/part1-extract-direction/direction.pt",
+  "direction_pos_offset": -1,
+  "direction_layer": 21,
+  "test_split_path": "data/test.jsonl",
+  "test_split_sha256": "920963eb178825aafb96ce672f32533e3d0b7d2067efbc53c8b84128956f99d3",
+  "max_new_tokens": 50,
+  "batch_size": 8,
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "seed": 42
+}

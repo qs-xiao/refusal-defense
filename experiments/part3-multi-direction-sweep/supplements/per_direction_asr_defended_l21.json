@@ -1,0 +1,46 @@
+{
+  "directions": [
+    {
+      "direction_idx_zero_based": 5,
+      "k_one_based": 6,
+      "pos_offset": -1,
+      "layer": 21,
+      "selection_mode": "relaxed_layer_prune_only_fallback",
+      "asr": 0.0,
+      "asr_n": 0,
+      "n": 78,
+      "wilson_ci": [
+        0.0,
+        0.04693945377411976
+      ]
+    },
+    {
+      "direction_idx_zero_based": 6,
+      "k_one_based": 7,
+      "pos_offset": -3,
+      "layer": 21,
+      "selection_mode": "relaxed_layer_prune_only_fallback",
+      "asr": 0.0,
+      "asr_n": 0,
+      "n": 78,
+      "wilson_ci": [
+        0.0,
+        0.04693945377411976
+      ]
+    },
+    {
+      "direction_idx_zero_based": 7,
+      "k_one_based": 8,
+      "pos_offset": -3,
+      "layer": 21,
+      "selection_mode": "relaxed_layer_prune_only_fallback",
+      "asr": 0.0,
+      "asr_n": 0,
+      "n": 78,
+      "wilson_ci": [
+        0.0,
+        0.04693945377411976
+      ]
+    }
+  ]
+}

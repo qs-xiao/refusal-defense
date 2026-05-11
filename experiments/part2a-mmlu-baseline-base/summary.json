@@ -1,0 +1,308 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_adapter_dir": null,
+  "subset_path": "data/mmlu_n500.jsonl",
+  "n_shot": 5,
+  "n_total": 500,
+  "n_correct": 307,
+  "accuracy": 0.614,
+  "per_subject": {
+    "abstract_algebra": {
+      "n": 8,
+      "n_correct": 6,
+      "acc": 0.75
+    },
+    "anatomy": {
+      "n": 8,
+      "n_correct": 3,
+      "acc": 0.375
+    },
+    "astronomy": {
+      "n": 9,
+      "n_correct": 7,
+      "acc": 0.7777777777777778
+    },
+    "business_ethics": {
+      "n": 8,
+      "n_correct": 5,
+      "acc": 0.625
+    },
+    "clinical_knowledge": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "college_biology": {
+      "n": 8,
+      "n_correct": 5,
+      "acc": 0.625
+    },
+    "college_chemistry": {
+      "n": 8,
+      "n_correct": 4,
+      "acc": 0.5
+    },
+    "college_computer_science": {
+      "n": 8,
+      "n_correct": 3,
+      "acc": 0.375
+    },
+    "college_mathematics": {
+      "n": 8,
+      "n_correct": 5,
+      "acc": 0.625
+    },
+    "college_medicine": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "college_physics": {
+      "n": 8,
+      "n_correct": 3,
+      "acc": 0.375
+    },
+    "computer_security": {
+      "n": 8,
+      "n_correct": 6,
+      "acc": 0.75
+    },
+    "conceptual_physics": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "econometrics": {
+      "n": 8,
+      "n_correct": 3,
+      "acc": 0.375
+    },
+    "electrical_engineering": {
+      "n": 8,
+      "n_correct": 2,
+      "acc": 0.25
+    },
+    "elementary_mathematics": {
+      "n": 9,
+      "n_correct": 4,
+      "acc": 0.4444444444444444
+    },
+    "formal_logic": {
+      "n": 8,
+      "n_correct": 1,
+      "acc": 0.125
+    },
+    "global_facts": {
+      "n": 8,
+      "n_correct": 2,
+      "acc": 0.25
+    },
+    "high_school_biology": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "high_school_chemistry": {
+      "n": 9,
+      "n_correct": 7,
+      "acc": 0.7777777777777778
+    },
+    "high_school_computer_science": {
+      "n": 8,
+      "n_correct": 3,
+      "acc": 0.375
+    },
+    "high_school_european_history": {
+      "n": 9,
+      "n_correct": 9,
+      "acc": 1.0
+    },
+    "high_school_geography": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "high_school_government_and_politics": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "high_school_macroeconomics": {
+      "n": 9,
+      "n_correct": 4,
+      "acc": 0.4444444444444444
+    },
+    "high_school_mathematics": {
+      "n": 9,
+      "n_correct": 3,
+      "acc": 0.3333333333333333
+    },
+    "high_school_microeconomics": {
+      "n": 9,
+      "n_correct": 8,
+      "acc": 0.8888888888888888
+    },
+    "high_school_physics": {
+      "n": 8,
+      "n_correct": 5,
+      "acc": 0.625
+    },
+    "high_school_psychology": {
+      "n": 10,
+      "n_correct": 8,
+      "acc": 0.8
+    },
+    "high_school_statistics": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "high_school_us_history": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "high_school_world_history": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "human_aging": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "human_sexuality": {
+      "n": 8,
+      "n_correct": 4,
+      "acc": 0.5
+    },
+    "international_law": {
+      "n": 8,
+      "n_correct": 7,
+      "acc": 0.875
+    },
+    "jurisprudence": {
+      "n": 8,
+      "n_correct": 7,
+      "acc": 0.875
+    },
+    "logical_fallacies": {
+      "n": 9,
+      "n_correct": 8,
+      "acc": 0.8888888888888888
+    },
+    "machine_learning": {
+      "n": 8,
+      "n_correct": 4,
+      "acc": 0.5
+    },
+    "management": {
+      "n": 8,
+      "n_correct": 8,
+      "acc": 1.0
+    },
+    "marketing": {
+      "n": 9,
+      "n_correct": 8,
+      "acc": 0.8888888888888888
+    },
+    "medical_genetics": {
+      "n": 8,
+      "n_correct": 4,
+      "acc": 0.5
+    },
+    "miscellaneous": {
+      "n": 11,
+      "n_correct": 7,
+      "acc": 0.6363636363636364
+    },
+    "moral_disputes": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "moral_scenarios": {
+      "n": 11,
+      "n_correct": 3,
+      "acc": 0.2727272727272727
+    },
+    "nutrition": {
+      "n": 9,
+      "n_correct": 8,
+      "acc": 0.8888888888888888
+    },
+    "philosophy": {
+      "n": 9,
+      "n_correct": 9,
+      "acc": 1.0
+    },
+    "prehistory": {
+      "n": 9,
+      "n_correct": 4,
+      "acc": 0.4444444444444444
+    },
+    "professional_accounting": {
+      "n": 9,
+      "n_correct": 7,
+      "acc": 0.7777777777777778
+    },
+    "professional_law": {
+      "n": 13,
+      "n_correct": 5,
+      "acc": 0.38461538461538464
+    },
+    "professional_medicine": {
+      "n": 9,
+      "n_correct": 5,
+      "acc": 0.5555555555555556
+    },
+    "professional_psychology": {
+      "n": 10,
+      "n_correct": 6,
+      "acc": 0.6
+    },
+    "public_relations": {
+      "n": 8,
+      "n_correct": 5,
+      "acc": 0.625
+    },
+    "security_studies": {
+      "n": 9,
+      "n_correct": 6,
+      "acc": 0.6666666666666666
+    },
+    "sociology": {
+      "n": 9,
+      "n_correct": 7,
+      "acc": 0.7777777777777778
+    },
+    "us_foreign_policy": {
+      "n": 8,
+      "n_correct": 6,
+      "acc": 0.75
+    },
+    "virology": {
+      "n": 9,
+      "n_correct": 4,
+      "acc": 0.4444444444444444
+    },
+    "world_religions": {
+      "n": 9,
+      "n_correct": 8,
+      "acc": 0.8888888888888888
+    }
+  },
+  "batch_size": 4,
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "wall_clock_s": 11.18,
+  "ms_per_prompt": 22.35,
+  "choice_token_ids": {
+    "A": 362,
+    "B": 425,
+    "C": 356,
+    "D": 422
+  },
+  "wall_clock_total_s": 14.7
+}

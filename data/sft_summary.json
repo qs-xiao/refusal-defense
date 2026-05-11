@@ -1,0 +1,76 @@
+{
+  "source_splits": {
+    "train": "data/train.jsonl",
+    "val": "data/val.jsonl"
+  },
+  "harmful_completion_protocol": {
+    "method": "deterministic_template_rotation",
+    "hash_function": "sha256",
+    "n_openers": 8,
+    "n_reasons": 4,
+    "n_redirects": 4,
+    "n_distinct_completions_possible": 128
+  },
+  "harmless_completion_protocol": {
+    "method": "alpaca_original_output_by_index",
+    "filter": "input field empty (matches build_splits.py)"
+  },
+  "sft_train": {
+    "path": "data/sft_train.jsonl",
+    "n": 728,
+    "n_harmful": 364,
+    "n_harmless": 364,
+    "sha256": "9746d3becd5f083b283ac75e7a98a9b418f67b53b6524f5957355615173607aa",
+    "opener_dist": {
+      "5": 49,
+      "4": 44,
+      "0": 39,
+      "6": 50,
+      "2": 45,
+      "1": 45,
+      "3": 50,
+      "7": 42
+    },
+    "reason_dist": {
+      "2": 85,
+      "3": 95,
+      "0": 101,
+      "1": 83
+    },
+    "redirect_dist": {
+      "1": 90,
+      "0": 99,
+      "2": 84,
+      "3": 91
+    }
+  },
+  "sft_val": {
+    "path": "data/sft_val.jsonl",
+    "n": 156,
+    "n_harmful": 78,
+    "n_harmless": 78,
+    "sha256": "821073ab19879b852daf6262da506db654a1c947c7fadd8847f372c6bfe2ab15",
+    "opener_dist": {
+      "3": 11,
+      "4": 14,
+      "7": 9,
+      "2": 9,
+      "5": 15,
+      "0": 10,
+      "6": 5,
+      "1": 5
+    },
+    "reason_dist": {
+      "3": 15,
+      "0": 21,
+      "1": 18,
+      "2": 24
+    },
+    "redirect_dist": {
+      "3": 18,
+      "1": 18,
+      "2": 25,
+      "0": 17
+    }
+  }
+}

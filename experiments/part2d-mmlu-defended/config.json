@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "lora_adapter_dir": "checkpoints/part2-lora-defense-v1",
+  "subset_path": "data/mmlu_n500.jsonl",
+  "subset_sha256": "f2b71d212281fffd0977fa963da65469870e06b323dc94830f4665a9ca729d00",
+  "n_shot": 5,
+  "batch_size": 4,
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "seed": 42
+}

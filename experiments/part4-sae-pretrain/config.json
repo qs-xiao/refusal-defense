@@ -1,0 +1,38 @@
+{
+  "_comment": "Part 4 pre-training: (a) extract L21 residual-stream activations from FineWeb-Edu + AdvBench/Alpaca; (b) train two TopK SAEs (\u03bb=0 baseline + \u03bb=1e-4 Miller-strongest) on the cached activations.",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "extract": {
+    "layer_idx": 21,
+    "n_fineweb_edu": 10000,
+    "advbench_train_path": "data/train.jsonl",
+    "alpaca_train_path": "data/train.jsonl",
+    "max_length": 256,
+    "batch_size": 8,
+    "use_chat_template": false,
+    "last_tokens_only": 0,
+    "activations_out_path": "activations.safetensors"
+  },
+  "sae": {
+    "activations_path": "activations.safetensors",
+    "d_model": 1536,
+    "d_sae": 16384,
+    "top_k": 20,
+    "lambda_orthos": [
+      0.0,
+      0.0001
+    ],
+    "n_active_ortho": 1024,
+    "batch_size": 256,
+    "lr": 0.0001,
+    "epochs": 1,
+    "seed": 42,
+    "log_interval": 100,
+    "eval_interval": 1000,
+    "_lr_calibration_note": "Original lr=5e-4 (10\u00d7 Miller's 5e-5) produced 93.6% dead features at \u03bb=0 (vs Miller's ~30%). Per \u00a7Decision \u00a74 smoke-calibration clause, lowered to 1e-4 (2\u00d7 Miller's 5e-5, conservative).",
+    "out_dir_per_lambda": "saes/lambda_{lambda_}",
+    "global_summary_path": "summary_all_saes.json"
+  }
+}

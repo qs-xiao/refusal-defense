@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Raw / cached datasets (regenerate via src/data/build_*.py)
+data/raw/
+data/cache/
+
+# Large model artifacts (regenerate via the corresponding experiment's run.sh)
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.pkl
+*.npy
+
+# Experiment artifacts (regenerate via run.sh)
+experiments/**/telemetry.log
+experiments/**/telemetry.log.*
+experiments/**/telemetry-*.log
+experiments/**/tmp/
+experiments/**/__pycache__/
+experiments/**/*.parquet
+experiments/**/results.jsonl
+
+# Caches
+.cache/
+hf_cache/
+torch_cache/
+
+# Logs
+*.log
+
+# LoRA adapter weights — regenerate via experiments/part2b-lora-defense-train/run.sh
+checkpoints/

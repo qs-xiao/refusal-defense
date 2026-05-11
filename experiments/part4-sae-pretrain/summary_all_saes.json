@@ -1,0 +1,50 @@
+[
+  {
+    "config": {
+      "d_model": 1536,
+      "d_sae": 16384,
+      "top_k": 20,
+      "lambda_ortho": 0.0,
+      "n_active_ortho": 1024,
+      "batch_size": 256,
+      "lr": 0.0001,
+      "epochs": 1,
+      "seed": 42,
+      "dtype": "torch.bfloat16"
+    },
+    "n_steps": 9543,
+    "n_params": 50333184,
+    "train_wall_clock_s": 32.49052572250366,
+    "final_eval_recon_loss": 0.4879150390625,
+    "final_dead_feature_frac": 0.95751953125,
+    "final_full_ortho_penalty": 87040.0,
+    "ckpt_path": "experiments/part4-sae-pretrain/saes/lambda_0.0/sae.safetensors",
+    "log_path": "experiments/part4-sae-pretrain/saes/lambda_0.0/log.jsonl",
+    "lambda_ortho": 0.0,
+    "lambda_tag": "0.0"
+  },
+  {
+    "config": {
+      "d_model": 1536,
+      "d_sae": 16384,
+      "top_k": 20,
+      "lambda_ortho": 0.0001,
+      "n_active_ortho": 1024,
+      "batch_size": 256,
+      "lr": 0.0001,
+      "epochs": 1,
+      "seed": 42,
+      "dtype": "torch.bfloat16"
+    },
+    "n_steps": 9543,
+    "n_params": 50333184,
+    "train_wall_clock_s": 42.9715313911438,
+    "final_eval_recon_loss": 0.4942626953125,
+    "final_dead_feature_frac": 0.9571533203125,
+    "final_full_ortho_penalty": 65280.0,
+    "ckpt_path": "experiments/part4-sae-pretrain/saes/lambda_1e-04/sae.safetensors",
+    "log_path": "experiments/part4-sae-pretrain/saes/lambda_1e-04/log.jsonl",
+    "lambda_ortho": 0.0001,
+    "lambda_tag": "1e-04"
+  }
+]

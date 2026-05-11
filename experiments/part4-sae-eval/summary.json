@@ -1,0 +1,65 @@
+{
+  "q1": {
+    "lambda_0_k_concentration": 7269,
+    "lambda_1e-4_k_concentration": 7281,
+    "ratio_l1e4_over_l0": 1.001650846058605,
+    "interpretation": "ratio < 1 means \u03bb=1e-4 concentrates refusal into fewer features (b-H1); ratio > 1 means it distributes refusal across more features (b-H2); ratio \u2248 1 means no measurable effect (b-H0)."
+  },
+  "q2": {
+    "lambda_0_top_k_feature_idx": [
+      9275,
+      10661,
+      7085,
+      13943,
+      1558,
+      16141,
+      12397,
+      6326,
+      9332,
+      12540,
+      4652,
+      9857,
+      512,
+      12823,
+      2234,
+      14923,
+      278,
+      6010,
+      8504,
+      436
+    ],
+    "lambda_1e-4_top_k_feature_idx": [
+      10661,
+      278,
+      12397,
+      13943,
+      7085,
+      9275,
+      12823,
+      9332,
+      4652,
+      12513,
+      8504,
+      6010,
+      6949,
+      4792,
+      11383,
+      16141,
+      9923,
+      512,
+      3101,
+      9857
+    ],
+    "overlap_jaccard": 0.5384615384615384,
+    "overlap_intersection_size": 14
+  },
+  "q3": {
+    "n_prompts": 10,
+    "lambda_0_top1_feature_idx": 9275,
+    "lambda_1e-4_top1_feature_idx": 10661,
+    "lambda_0_swap_zero_asr": 1.0,
+    "lambda_1e-4_swap_zero_asr": 1.0,
+    "reference_part1_single_direction_asr": 0.9487,
+    "interpretation": "If swap-zero ASR \u2248 Part 1's 94.87%, the chosen feature carries the refusal signal AND the SAE makes it cleanly intervenable. If swap-zero ASR ~= 0%, the feature doesn't encode refusal or the SAE intervention disrupts generation."
+  }
+}

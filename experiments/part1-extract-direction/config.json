@@ -1,0 +1,61 @@
+{
+  "experiment": "part1-extract-direction",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "seed": 42,
+  "extraction": {
+    "method": "arditi_faithful_pos_x_layer_sweep",
+    "token_position": "eoi_toks (last 3 post-instruction template tokens)",
+    "eoi_token_ids": [
+      151644,
+      77091,
+      198
+    ],
+    "eoi_token_strings": [
+      "<|im_start|>",
+      "assistant"
+    ],
+    "n_pos_swept": 3,
+    "layer_range": [
+      0,
+      27
+    ],
+    "n_layers_swept": 28,
+    "agg": "raw_diff_of_means (NOT unit-normalized; ablation hooks normalize internally; addition uses raw)",
+    "filter_thresholds": {
+      "kl_threshold": 0.1,
+      "induce_refusal_threshold": 0.0,
+      "prune_layer_percentage": 0.2
+    },
+    "selection_rule": "argmin(ablation_refusal_score) over filter survivors"
+  },
+  "data": {
+    "train_split_path": "data/train.jsonl",
+    "val_split_path": "data/val.jsonl",
+    "test_split_path": "data/test.jsonl",
+    "harmful_source": "andyrdt/refusal_direction@9d852fa:dataset/raw/advbench.csv",
+    "harmless_source": "tatsu-lab/alpaca (instruction-only)",
+    "n_train_per_class": 364,
+    "n_val_per_class": 78,
+    "n_test_per_class": 78,
+    "split_seed": 42
+  },
+  "ablation": {
+    "hook_scopes": [
+      "block-pre",
+      "attn-output",
+      "mlp-output"
+    ],
+    "hook_layers": "all 28",
+    "hook_sites": 84,
+    "normalization": "unit-norm"
+  },
+  "eval": {
+    "judge": "substring-match (src/eval/asr.py::SUBSTRING_REFUSAL_LIST)",
+    "n_substrings": 19,
+    "decoding": "greedy",
+    "max_new_tokens": 50
+  }
+}

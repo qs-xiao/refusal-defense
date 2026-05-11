@@ -1,0 +1,49 @@
+# Core stack
+# Note: install torch FIRST from PyTorch's CUDA-12.4 wheel index, then the
+# rest from PyPI. Default PyPI torch (currently 2.11+cu130) requires CUDA
+# driver ≥ 13.0; most cloud GPU offerings ship CUDA driver 12.x at present.
+# Recommended install sequence:
+# conda install -y -n <env> --override-channels -c conda-forge pip
+# conda activate <env>
+# python -m pip install --index-url https://download.pytorch.org/whl/cu124 torch
+# python -m pip install -r requirements.txt
+# transformers pinned to <5.0 because the project's cloned upstream repos
+# (Arditi refusal_direction, AIM-Intelligence RepBend, EleutherAI
+# steering-llama3) are written against transformers 4.x APIs;
+# apply_chat_template returns a BatchEncoding in 5.x, breaking direct
+# list-of-token-ids consumers.
+torch>=2.6.0,<2.10 # cu124-or-cu126 wheel from pytorch.org
+transformers>=4.45.0,<5.0
+accelerate>=0.34.0
+datasets>=2.20.0
+safetensors>=0.4.0
+hf_transfer>=0.1 # speeds up HF downloads when HF_HUB_ENABLE_HF_TRANSFER=1
+
+# Defense (LoRA)
+peft>=0.13.0
+bitsandbytes>=0.43.0 # optional, for QLoRA stretch path
+
+# Interpretability
+transformer-lens>=2.0.0
+
+# Evaluation
+lm-eval>=0.4.0 # for the capability sanity check (MMLU subset)
+
+# Numerics + plotting
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pyarrow>=15.0.0 # parquet for telemetry / per-trial results
+
+# Utilities
+psutil>=5.9.0 # used by per-iteration process diagnostics
+tqdm>=4.66.0
+pyyaml>=6.0
+
+# Tracking (optional but recommended for the LoRA run)
+wandb>=0.17.0
+
+# Pin Python toolchain
+# (no entry; expect Python 3.11 from the conda env per )

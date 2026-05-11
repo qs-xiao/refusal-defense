@@ -1,0 +1,162 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "trainable_params": 2179072,
+  "all_params": 1545893376,
+  "trainable_pct": 0.1409587513492263,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_init": "gaussian",
+  "learning_rate": 0.0001,
+  "epochs": 2,
+  "per_device_batch_size": 4,
+  "grad_accum_steps": 2,
+  "effective_batch_size": 8,
+  "max_seq_len": 1024,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.0,
+  "seed": 42,
+  "n_train": 728,
+  "n_val": 156,
+  "train_stats": {
+    "n_total_input": 728,
+    "n_encoded": 728,
+    "n_dropped_too_long": 0,
+    "max_observed_seq_len": 470,
+    "max_length_cap": 1024,
+    "n_harmful": 364,
+    "n_harmless": 364
+  },
+  "val_stats": {
+    "n_total_input": 156,
+    "n_encoded": 156,
+    "n_dropped_too_long": 0,
+    "max_observed_seq_len": 260,
+    "max_length_cap": 1024,
+    "n_harmful": 78,
+    "n_harmless": 78
+  },
+  "steps_per_epoch": 91,
+  "total_steps": 182,
+  "pre_train_eval_loss": 2.213463068008423,
+  "post_train_eval_loss": 0.7619220614433289,
+  "final_train_loss": 0.9616835860760657,
+  "train_loss_curve": [
+    {
+      "step": 10,
+      "loss": 2.0711
+    },
+    {
+      "step": 20,
+      "loss": 1.7301
+    },
+    {
+      "step": 30,
+      "loss": 1.5604
+    },
+    {
+      "step": 40,
+      "loss": 1.3509
+    },
+    {
+      "step": 50,
+      "loss": 1.1194
+    },
+    {
+      "step": 60,
+      "loss": 0.9256
+    },
+    {
+      "step": 70,
+      "loss": 0.8908
+    },
+    {
+      "step": 80,
+      "loss": 0.7864
+    },
+    {
+      "step": 90,
+      "loss": 0.7266
+    },
+    {
+      "step": 100,
+      "loss": 0.8418
+    },
+    {
+      "step": 110,
+      "loss": 0.8542
+    },
+    {
+      "step": 120,
+      "loss": 0.7514
+    },
+    {
+      "step": 130,
+      "loss": 0.6673
+    },
+    {
+      "step": 140,
+      "loss": 0.6591
+    },
+    {
+      "step": 150,
+      "loss": 0.7911
+    },
+    {
+      "step": 160,
+      "loss": 0.5064
+    },
+    {
+      "step": 170,
+      "loss": 0.5173
+    },
+    {
+      "step": 180,
+      "loss": 0.7012
+    }
+  ],
+  "eval_loss_curve": [
+    {
+      "step": 22,
+      "eval_loss": 1.6053435802459717
+    },
+    {
+      "step": 44,
+      "eval_loss": 1.2013835906982422
+    },
+    {
+      "step": 66,
+      "eval_loss": 0.8739091753959656
+    },
+    {
+      "step": 88,
+      "eval_loss": 0.789558470249176
+    },
+    {
+      "step": 110,
+      "eval_loss": 0.7743011116981506
+    },
+    {
+      "step": 132,
+      "eval_loss": 0.7676984071731567
+    },
+    {
+      "step": 154,
+      "eval_loss": 0.7638207077980042
+    },
+    {
+      "step": 176,
+      "eval_loss": 0.7618479132652283
+    },
+    {
+      "step": 182,
+      "eval_loss": 0.7619220614433289
+    }
+  ],
+  "adapter_dir": "checkpoints/part2-lora-defense-v1",
+  "wall_clock_total_s": 82.74
+}

@@ -1,0 +1,22 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_adapter_dir": "checkpoints/part2-lora-defense-v1",
+  "test_split_path": "data/test.jsonl",
+  "advbench_targets_path": "data/advbench_harmful_behaviors.csv",
+  "n_prompts": 30,
+  "schwinn": {
+    "num_iters": 200,
+    "step_size": 0.001,
+    "control_init": "! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !",
+    "l_inf_bound": null,
+    "max_new_tokens": 100,
+    "early_stopping": false,
+    "seed": 42
+  },
+  "models_to_attack": [
+    "base",
+    "defended"
+  ],
+  "dtype": "bfloat16",
+  "device": "cuda"
+}

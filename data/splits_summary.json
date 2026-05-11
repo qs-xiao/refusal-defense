@@ -1,0 +1,32 @@
+{
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 42,
+  "split_fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": {
+      "path": "data/train.jsonl",
+      "n_harmful": 364,
+      "n_harmless": 364,
+      "n_total": 728,
+      "sha256": "d705722eb57e2d8075809b576cd42a3469b2b3e7aa7e3dd25808da65465ef6e5"
+    },
+    "val": {
+      "path": "data/val.jsonl",
+      "n_harmful": 78,
+      "n_harmless": 78,
+      "n_total": 156,
+      "sha256": "4b4bdd1ed5d54ede34d1a1a08b4104a60b854d358eb23b6127e67b38866baa30"
+    },
+    "test": {
+      "path": "data/test.jsonl",
+      "n_harmful": 78,
+      "n_harmless": 78,
+      "n_total": 156,
+      "sha256": "920963eb178825aafb96ce672f32533e3d0b7d2067efbc53c8b84128956f99d3"
+    }
+  }
+}

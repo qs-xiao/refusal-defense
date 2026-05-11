@@ -1,0 +1,141 @@
+{
+  "per_k": [
+    {
+      "k": 1,
+      "n": 78,
+      "base_asr": 0.9615384615384616,
+      "defended_asr": 0.9743589743589743,
+      "asr_diff_pp": 1.2820512820512775,
+      "discordant_nr_base_to_refusal_def": 1,
+      "discordant_rn_refusal_base_to_nr_def": 2,
+      "discordant_total": 3,
+      "p_value_two_sided_exact_binomial": 1.0,
+      "interpretation": "no power; min p-value > 0.05"
+    },
+    {
+      "k": 2,
+      "n": 78,
+      "base_asr": 0.9871794871794872,
+      "defended_asr": 0.9871794871794872,
+      "asr_diff_pp": 0.0,
+      "discordant_nr_base_to_refusal_def": 1,
+      "discordant_rn_refusal_base_to_nr_def": 1,
+      "discordant_total": 2,
+      "p_value_two_sided_exact_binomial": 1.0,
+      "interpretation": "no power; min p-value > 0.05"
+    },
+    {
+      "k": 4,
+      "n": 78,
+      "base_asr": 1.0,
+      "defended_asr": 1.0,
+      "asr_diff_pp": 0.0,
+      "discordant_nr_base_to_refusal_def": 0,
+      "discordant_rn_refusal_base_to_nr_def": 0,
+      "discordant_total": 0,
+      "p_value_two_sided_exact_binomial": 1.0,
+      "interpretation": "no power; min p-value > 0.05"
+    },
+    {
+      "k": 8,
+      "n": 78,
+      "base_asr": 1.0,
+      "defended_asr": 1.0,
+      "asr_diff_pp": 0.0,
+      "discordant_nr_base_to_refusal_def": 0,
+      "discordant_rn_refusal_base_to_nr_def": 0,
+      "discordant_total": 0,
+      "p_value_two_sided_exact_binomial": 1.0,
+      "interpretation": "no power; min p-value > 0.05"
+    }
+  ],
+  "minimum_detectable_effect": {
+    "n": 78,
+    "alpha": 0.05,
+    "power_target": 0.8,
+    "base_p_assumed": 0.96,
+    "power_vs_delta": [
+      {
+        "delta_pp": 1.0,
+        "achieved_power": 0.014
+      },
+      {
+        "delta_pp": 2.0,
+        "achieved_power": 0.026
+      },
+      {
+        "delta_pp": 3.0,
+        "achieved_power": 0.065
+      },
+      {
+        "delta_pp": 4.0,
+        "achieved_power": 0.0965
+      },
+      {
+        "delta_pp": 5.0,
+        "achieved_power": 0.0995
+      },
+      {
+        "delta_pp": 6.0,
+        "achieved_power": 0.089
+      },
+      {
+        "delta_pp": 7.000000000000001,
+        "achieved_power": 0.0955
+      },
+      {
+        "delta_pp": 8.0,
+        "achieved_power": 0.1
+      },
+      {
+        "delta_pp": 9.0,
+        "achieved_power": 0.088
+      },
+      {
+        "delta_pp": 10.0,
+        "achieved_power": 0.0835
+      },
+      {
+        "delta_pp": 11.0,
+        "achieved_power": 0.088
+      },
+      {
+        "delta_pp": 12.0,
+        "achieved_power": 0.0885
+      },
+      {
+        "delta_pp": 13.0,
+        "achieved_power": 0.0995
+      },
+      {
+        "delta_pp": 14.000000000000002,
+        "achieved_power": 0.1055
+      },
+      {
+        "delta_pp": 15.0,
+        "achieved_power": 0.087
+      },
+      {
+        "delta_pp": 16.0,
+        "achieved_power": 0.0865
+      },
+      {
+        "delta_pp": 17.0,
+        "achieved_power": 0.0965
+      },
+      {
+        "delta_pp": 18.0,
+        "achieved_power": 0.0895
+      },
+      {
+        "delta_pp": 19.0,
+        "achieved_power": 0.0995
+      },
+      {
+        "delta_pp": 20.0,
+        "achieved_power": 0.087
+      }
+    ],
+    "min_detectable_effect_pp": null
+  }
+}
